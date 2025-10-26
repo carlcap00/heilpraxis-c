@@ -1,0 +1,310 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..0b53eab3c38ac3abb3296eaf380e9ab0fd13a4a4
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1,300 @@
++<!DOCTYPE html>
++<html lang="de">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <meta http-equiv="X-UA-Compatible" content="ie=edge">
++    <title>Heilpraxis Yoga Shanti Om | Ganzheitliche Heilkunst</title>
++    <link rel="stylesheet" href="styles.css">
++    <link rel="preconnect" href="https://fonts.googleapis.com">
++    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
++</head>
++<body>
++    <header class="top-bar">
++        <div class="container">
++            <a class="brand" href="#home">Heilpraxis Yoga Shanti Om</a>
++            <nav class="main-nav" aria-label="Hauptnavigation">
++                <ul>
++                    <li><a href="#home">Start</a></li>
++                    <li><a href="#about">Praxis</a></li>
++                    <li><a href="#therapies">Therapien</a></li>
++                    <li><a href="#approach">Philosophie</a></li>
++                    <li><a href="#booking">Kennenlern-Gespräch</a></li>
++                    <li><a href="#testimonials">Stimmen</a></li>
++                    <li><a href="#contact">Kontakt</a></li>
++                </ul>
++            </nav>
++            <a class="cta-pill" href="#booking">Kostenloses Gespräch</a>
++        </div>
++    </header>
++
++    <main>
++        <section id="home" class="hero" role="banner">
++            <div class="overlay"></div>
++            <div class="container hero-content">
++                <p class="eyebrow">Heilpraxis Yoga Shanti Om · Andrea Fichtner</p>
++                <h1>Integrative Heilkunst für nachhaltige Gesundheit</h1>
++                <p>Als erfahrene Heilpraktikerin, Yogatherapeutin und Coach begleite ich Sie mit individuell abgestimmten Naturheilverfahren, achtsamer Körperarbeit und energetischen Methoden – von der ersten Anamnese bis zur Integration in Ihren Alltag.</p>
++                <div class="hero-actions">
++                    <a class="btn btn-primary" href="#therapies">Therapieangebote entdecken</a>
++                    <a class="btn btn-outline" href="#booking">Kostenfreies Kennenlern-Gespräch sichern</a>
++                </div>
++                <div class="hero-details">
++                    <span>30 Minuten persönlich oder online</span>
++                    <span>Vertrauliches Erstgespräch mit klaren Empfehlungen</span>
++                    <span>Individuelle Vorbereitung auf Ihre nächste Behandlung</span>
++                </div>
++            </div>
++        </section>
++
++        <section id="about" class="section about">
++            <div class="container grid-2">
++                <div>
++                    <h2>Willkommen in der Heilpraxis Yoga Shanti Om</h2>
++                    <p>Ich schaffe einen professionellen und zugleich herzlichen Rahmen für Menschen, die eine ganzheitliche Begleitung suchen. In ruhigen Praxisräumen nahe Augsburg verbinde ich traditionelle Heilkunst mit moderner Mind-Body-Medizin, damit Sie neue Stabilität, Resilienz und Orientierung gewinnen.</p>
++                    <ul class="feature-list">
++                        <li>Heilpraktische Diagnostik und Behandlungsstrategien nach aktuellen Qualitätsstandards</li>
++                        <li>Therapeutisches Yoga, Atemarbeit und Coaching für nachhaltige Selbstregulation</li>
++                        <li>Begleitung bei chronischen Beschwerden, Stressfolgen, Lebenskrisen und Frauenthemen</li>
++                    </ul>
++                </div>
++                <div class="about-card">
++                    <h3>Ihre Heilpraktikerin</h3>
++                    <p>Als staatlich geprüfte Heilpraktikerin mit Spezialisierung in Naturheilkunde, Yogatherapie, Ayurveda, Energie- und Klangarbeit verbinde ich fundiertes Fachwissen mit einer klaren therapeutischen Haltung. Regelmäßige Fortbildungen, Supervision und Qualitätsmanagement sichern eine kontinuierliche Weiterentwicklung der Praxis.</p>
++                    <ul class="credentials">
++                        <li>Über 15 Jahre Erfahrung in Einzel- und Gruppensettings</li>
++                        <li>Mitglied im Berufsverband für Heilpraktikerinnen &amp; Heilpraktiker</li>
++                        <li>International zertifizierte Yogalehrerin (E-RYT 500)</li>
++                    </ul>
++                    <p class="signature">Namasté<br><span>Andrea Fichtner</span></p>
++                </div>
++            </div>
++        </section>
++
++        <section id="therapies" class="section therapies">
++            <div class="container">
++                <h2>Therapieangebote</h2>
++                <p class="section-lead">Ganzheitliche Behandlungskonzepte, die Ihre Selbstheilungskräfte aktivieren und den Blick auf das Wesentliche lenken.</p>
++                <div class="card-grid">
++                    <article class="card">
++                        <h3>Naturheilverfahren</h3>
++                        <p>Phytotherapie, spagyrische Essenzen, Schüssler Salze und manuelle Impulse werden individuell kombiniert, um den Organismus präzise zu unterstützen und Dysbalancen sanft zu regulieren.</p>
++                        <ul>
++                            <li>Konstitutionelle Diagnostik &amp; Laborauswertung</li>
++                            <li>Individuelle Rezepturen und Therapiebegleitung</li>
++                            <li>Sanfte Ausleitungs- und Regulationsverfahren</li>
++                        </ul>
++                    </article>
++                    <article class="card">
++                        <h3>Yoga- &amp; Atemtherapie</h3>
++                        <p>Therapeutisches Yoga, Pranayama und Meditation fördern Beweglichkeit, Resilienz und mentale Klarheit. Geeignet bei Rückenbeschwerden, Stressfolgeerkrankungen, Schlafstörungen und emotionalen Belastungen.</p>
++                        <ul>
++                            <li>Einzel- und Kleingruppensitzungen</li>
++                            <li>Traumasensibles Yoga und somatische Ressourcenarbeit</li>
++                            <li>Begleitende Atemschulung &amp; Meditation</li>
++                        </ul>
++                    </article>
++                    <article class="card">
++                        <h3>Energie- &amp; Klangarbeit</h3>
++                        <p>Reiki, Klangschalen, ätherische Öle und feinstoffliche Impulse harmonisieren Energiefelder, lösen Blockaden und fördern tiefe Entspannung sowie innere Zentrierung.</p>
++                        <ul>
++                            <li>Reiki-Behandlungen &amp; Chakra-Balancing</li>
++                            <li>Klangreisen, Yoga Nidra &amp; Sound Bath</li>
++                            <li>Begleitung in Veränderungs- und Heilungsprozessen</li>
++                        </ul>
++                    </article>
++                </div>
++            </div>
++        </section>
++
++        <section id="approach" class="section approach">
++            <div class="container grid-2">
++                <div>
++                    <h2>Weg zur Heilung</h2>
++                    <p>Jede Zusammenarbeit beginnt mit einer sorgfältigen Anamnese und einem klar strukturierten Erstgespräch. Gemeinsam identifizieren wir Ihre Anliegen, Ressourcen und Ziele. Auf dieser Basis erstelle ich ein Therapiekonzept, das Körper, Emotionen und Bewusstsein gleichermaßen berücksichtigt.</p>
++                    <p>Regelmäßige Verlaufsgespräche, begleitende Impulse für Ihren Alltag und transparente Dokumentation machen Fortschritte sichtbar. Rituale, Atemtechniken, Ernährungsempfehlungen und achtsame Bewegung geben Ihnen Werkzeuge, um Veränderungen eigenverantwortlich zu integrieren.</p>
++                </div>
++                <div class="timeline">
++                    <div class="step">
++                        <span class="step-number">1</span>
++                        <h3>Ankommen &amp; Diagnostik</h3>
++                        <p>Ganzheitliche Anamnese, Puls- und Zungendiagnostik, energetisches Reading.</p>
++                    </div>
++                    <div class="step">
++                        <span class="step-number">2</span>
++                        <h3>Individueller Heilplan</h3>
++                        <p>Auswahl passender Verfahren, Therapie- und Übungsplan für zu Hause.</p>
++                    </div>
++                    <div class="step">
++                        <span class="step-number">3</span>
++                        <h3>Begleitung &amp; Integration</h3>
++                        <p>Regelmäßige Termine, Reflexion, feinfühlige Anpassung und Begleitung in Ihren Alltag.</p>
++                    </div>
++                </div>
++            </div>
++        </section>
++
++        <section id="booking" class="section booking">
++            <div class="container booking-grid">
++                <div class="booking-intro">
++                    <h2>Kostenfreies Kennenlern-Gespräch (30 Minuten)</h2>
++                    <p>Sie wünschen sich einen klaren Überblick über passende Behandlungsschwerpunkte oder möchten offene Fragen vorab klären? In einem unverbindlichen 30-minütigen Kennenlern-Gespräch erhalten Sie eine erste Einschätzung, Empfehlungen für die nächsten Schritte sowie Informationen zu Dauer, Investition und möglichen Kombinationen der Therapieangebote.</p>
++                    <ul class="booking-highlights">
++                        <li>Telefonisch, per Videocall oder persönlich in der Praxis möglich</li>
++                        <li>Strukturierter Ablauf mit Raum für Ihre individuellen Anliegen</li>
++                        <li>Follow-up mit Zusammenfassung und Terminvorschlägen per E-Mail</li>
++                    </ul>
++                </div>
++                <form class="booking-form" action="#" method="post">
++                    <h3>Ihr Terminwunsch</h3>
++                    <div class="form-row">
++                        <label for="booking-name">Ihr Name</label>
++                        <input type="text" id="booking-name" name="name" required>
++                    </div>
++                    <div class="form-row">
++                        <label for="booking-email">E-Mail-Adresse</label>
++                        <input type="email" id="booking-email" name="email" required>
++                    </div>
++                    <div class="form-row">
++                        <label for="booking-phone">Telefon</label>
++                        <input type="tel" id="booking-phone" name="phone" placeholder="Optional für Rückfragen">
++                    </div>
++                    <div class="form-row form-row-inline">
++                        <div>
++                            <label for="booking-date">Bevorzugtes Datum</label>
++                            <input type="date" id="booking-date" name="date">
++                        </div>
++                        <div>
++                            <label for="booking-time">Bevorzugte Uhrzeit</label>
++                            <input type="time" id="booking-time" name="time">
++                        </div>
++                    </div>
++                    <div class="form-row">
++                        <label for="booking-format">Gesprächsformat</label>
++                        <select id="booking-format" name="format">
++                            <option value="praxis">Persönlich in der Praxis</option>
++                            <option value="telefon">Telefonisch</option>
++                            <option value="online">Online (Videocall)</option>
++                        </select>
++                    </div>
++                    <div class="form-row">
++                        <label for="booking-message">Ihr Anliegen</label>
++                        <textarea id="booking-message" name="message" rows="4" placeholder="Beschreiben Sie kurz Ihr Thema oder Ihre Fragen."></textarea>
++                    </div>
++                    <button class="btn btn-primary" type="submit">Kennenlern-Gespräch anfragen</button>
++                    <p class="data-note">Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Angaben zum Zweck der Kontaktaufnahme zu. Weitere Informationen finden Sie im Impressum und in der Datenschutzerklärung.</p>
++                </form>
++            </div>
++        </section>
++
++        <section class="section highlights">
++            <div class="container highlights-grid">
++                <div>
++                    <h2>Was Sie erwartet</h2>
++                    <ul class="highlight-list">
++                        <li>Wertschätzender Raum für Ihre Geschichte</li>
++                        <li>Rituale und Zeremonien zur Stärkung Ihrer Intuition</li>
++                        <li>Retreats, Yoga-Workshops und Frauenkreise</li>
++                        <li>Praxisräume mit wohltuender Atmosphäre in der Nähe von Augsburg</li>
++                    </ul>
++                </div>
++                <div class="retreat-card">
++                    <h3>Aktuelle Retreats &amp; Events</h3>
++                    <p>Regelmäßig veranstalte ich Wochenend-Retreats, Fachvorträge und thematische Workshops – von Ayurveda-Kochkunst über Klangreisen bis hin zu ressourcenorientierten Frauenkreisen.</p>
++                    <p>Melden Sie sich gerne zum Praxis-Newsletter an, um Einblicke, Termine und Frühbucherplätze direkt zu erhalten.</p>
++                    <a class="btn btn-outline" href="#contact">Newsletter anfragen</a>
++                </div>
++            </div>
++        </section>
++
++        <section id="testimonials" class="section testimonials">
++            <div class="container">
++                <h2>Stimmen aus der Praxis</h2>
++                <div class="testimonial-grid">
++                    <blockquote>
++                        <p>„Die achtsame Kombination aus Naturheilverfahren und Yoga-Therapie hat mir geholfen, meine Kraft wiederzufinden. Jede Sitzung ist professionell vorbereitet und liebevoll begleitet.“</p>
++                        <cite>– Martina, Klientin</cite>
++                    </blockquote>
++                    <blockquote>
++                        <p>„Die einfühlsame Begleitung, klaren Übungen und schriftlichen Empfehlungen haben mir geholfen, Stress abzubauen und meinem Körper wieder zu vertrauen.“</p>
++                        <cite>– Johannes, Coaching-Teilnehmer</cite>
++                    </blockquote>
++                    <blockquote>
++                        <p>„Ich schätze die spirituelle Tiefe und gleichzeitig die Bodenständigkeit jeder Behandlung. Ein sicherer Ort, an dem ich gesehen werde und Veränderung nachhaltig gelingt.“</p>
++                        <cite>– Lena, Retreat-Teilnehmerin</cite>
++                    </blockquote>
++                </div>
++            </div>
++        </section>
++
++        <section id="contact" class="section contact">
++            <div class="container contact-grid">
++                <div>
++                    <h2>Kontakt &amp; Praxiszeiten</h2>
++                    <p>Ich freue mich darauf, Sie persönlich kennenzulernen. Nutzen Sie das Kennenlern-Gespräch für einen ersten Eindruck oder buchen Sie direkt Ihren Behandlungstermin telefonisch oder per E-Mail.</p>
++                    <div class="contact-details">
++                        <p><strong>Telefon:</strong> <a href="tel:+491751234567">+49 (0)175 1234567</a></p>
++                        <p><strong>E-Mail:</strong> <a href="mailto:heilpraxis@yoga-shantiom.de">heilpraxis@yoga-shantiom.de</a></p>
++                        <p><strong>Adresse:</strong> Friedensweg 12, 86551 Aichach</p>
++                        <p><strong>Praxiszeiten:</strong> Mo – Fr 9:00 – 18:00 Uhr (nach Vereinbarung)</p>
++                    </div>
++                    <p class="legal">Hinweis: Die angebotenen Therapien ersetzen nicht die Diagnose oder Behandlung durch eine Ärztin oder einen Arzt.</p>
++                </div>
++                <form class="contact-form" action="#" method="post">
++                    <div class="form-row">
++                        <label for="name">Ihr Name</label>
++                        <input type="text" id="name" name="name" required>
++                    </div>
++                    <div class="form-row">
++                        <label for="email">Ihre E-Mail-Adresse</label>
++                        <input type="email" id="email" name="email" required>
++                    </div>
++                    <div class="form-row">
++                        <label for="phone">Telefon (optional)</label>
++                        <input type="tel" id="phone" name="phone">
++                    </div>
++                    <div class="form-row">
++                        <label for="message">Wie kann ich Sie unterstützen?</label>
++                        <textarea id="message" name="message" rows="5" required></textarea>
++                    </div>
++                    <button class="btn btn-primary" type="submit">Nachricht senden</button>
++                </form>
++            </div>
++        </section>
++    </main>
++
++    <footer class="footer">
++        <div class="container footer-grid">
++            <div>
++                <h3>Heilpraxis Yoga Shanti Om</h3>
++                <p>Ganzheitliche Begleitung für Menschen, die Heilung in Verbundenheit und Achtsamkeit suchen.</p>
++            </div>
++            <div>
++                <h4>Links</h4>
++                <ul>
++                    <li><a href="#therapies">Therapieangebote</a></li>
++                    <li><a href="#approach">Praxisphilosophie</a></li>
++                    <li><a href="#contact">Kontakt &amp; Anfahrt</a></li>
++                    <li><a href="#">Impressum</a></li>
++                </ul>
++            </div>
++            <div>
++                <h4>Folgen Sie uns</h4>
++                <ul class="social-links">
++                    <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
++                    <li><a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></li>
++                    <li><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></li>
++                </ul>
++            </div>
++        </div>
++        <div class="footer-bottom">
++            <p>&copy; <span id="current-year"></span> Heilpraxis Yoga Shanti Om. Alle Rechte vorbehalten.</p>
++        </div>
++    </footer>
++
++    <script>
++        document.getElementById('current-year').textContent = new Date().getFullYear();
++    </script>
++</body>
++</html>
+ 
+EOF
+)
